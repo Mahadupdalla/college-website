@@ -4,6 +4,7 @@ import { CourseDetail } from './pages/CourseDetail.tsx'
 import { Contact } from './pages/Contact.tsx'
 import { Courses } from './pages/Courses.tsx'
 import { Home } from './pages/Home.tsx'
+import { NotFound } from './pages/NotFound.tsx'
 import { ThankYou } from './pages/ThankYou.tsx'
 
 function App() {
@@ -19,6 +20,8 @@ function App() {
           <Route path="/courses/:id" element={<CourseDetail />} />
           <Route path="/contact" element={<Contact />} />
           <Route path="/thank-you" element={<ThankYou />} />
+          {/* * matches any URL that no route above matched */}
+          <Route path="*" element={<NotFound />} />
         </Route>
       </Routes>
     </BrowserRouter>
